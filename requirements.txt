@@ -1,0 +1,8 @@
+PyQt6>=6.6.0
+rapidocr-onnxruntime>=1.2.3
+onnxruntime>=1.18.0
+opencv-python>=4.8.0
+numpy>=1.26.0
+Pillow>=10.0.0
+pywin32>=306
+pyperclip>=1.8.2

@@ -1,0 +1,16 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# User runtime configuration & logs
+config.json
+*.log
+
+# Virtual environments & packaging artifacts
+.venv/
+venv/
+env/
+build/
+dist/
+*.spec
